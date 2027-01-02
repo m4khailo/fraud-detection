@@ -1,3 +1,4 @@
+# test that the package can be imported
 def test_package_import():
     import fraud_detection
 
