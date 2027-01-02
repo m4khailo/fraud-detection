@@ -8,6 +8,7 @@ def write_raw_files(raw_dir):
     train = pd.DataFrame(
         {
             "trans_date_trans_time": ["2020-01-02 10:00:00"],
+            "trans_num": ["b"],
             "cc_num": ["0123"],
             "amt": [50.0],
             "is_fraud": [0],
@@ -16,6 +17,7 @@ def write_raw_files(raw_dir):
     test = pd.DataFrame(
         {
             "trans_date_trans_time": ["2020-01-01 10:00:00"],
+            "trans_num": ["a"],
             "cc_num": ["0456"],
             "amt": [900.0],
             "is_fraud": [1],
